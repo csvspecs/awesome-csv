@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- Dosavy Dose History CSV Preview - [(Link)](https://www.dosavy.com/dose-history-csv#csv-file-picker) - Free browser-local preview for dates, medications, and amounts in a dose-history CSV. Includes a fictional Shotsy example. No signup or file upload for previews.
+
