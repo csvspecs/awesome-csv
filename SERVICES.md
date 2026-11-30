@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- Migration Gate - [(Link)](https://migration-gate-free.onrender.com/) - AI-created, browser-local review of up to 25 redirect-map rows with optional destination-crawl and old-URL inventory CSVs. Displays map and supplied-evidence findings; no live crawling or export in the free edition.
+
