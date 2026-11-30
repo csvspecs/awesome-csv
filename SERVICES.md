@@ -43,6 +43,8 @@ puts csv_string
 
 - csvkit - [(Source)](https://github.com/wireservice/csvkit), [(Doc)](http://csvkit.readthedocs.org)
 
+- CSV Rescue - [(Source)](https://github.com/amnzldai-hub/csv-rescue) - dependency-free Python CLI to trim fields, remove blank and duplicate records, and write a JSON change report without overwriting source files.
+
 - Panda read_csv - [(Doc)](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html)
 
 
