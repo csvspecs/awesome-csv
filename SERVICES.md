@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- BookBridge - [(Link)](https://qboconvert.hanzilla.co), [(Source)](https://github.com/hanzili/csv-to-qbo-cli) - browser-local bank and Stripe CSV to QuickBooks Web Connect (.qbo / OFX SGML) converter with deterministic FITIDs and NACHA ACH validation. No signup or file upload; includes a zero-dependency MIT Python 3 CLI.
+
