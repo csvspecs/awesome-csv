@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- Tabulr - [(Link)](https://tabulr.app) - free in-browser CSV and Excel editor to clean, compare and merge files, including very large ones; data never leaves your computer.
