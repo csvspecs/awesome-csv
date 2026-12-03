@@ -79,4 +79,5 @@ puts csv_string
 - CSV / JSON / XML Converter - [(Link)](https://nutilz.com/csv-json-xml-converter) - free tool that converts between CSV, JSON, and XML in any direction. No signup; files are processed in memory and discarded immediately, never stored or logged.
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
+- Purchase Order Receiving Exceptions - [(Link)](https://kit.chcbz.net/tools/purchase-order-receiving/) - free browser-local tool that compares ordered, good, and damaged quantities from one CSV and exports either all reviewed lines or only receiving exceptions, with no file upload or signup.
 
