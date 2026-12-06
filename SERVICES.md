@@ -80,5 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
-- CTP Studios CSV Import Check - [(Link)](https://brayster302.gumroad.com/csv-import-check) - browser sample for finding duplicate IDs, blank IDs, and uneven rows before a CSV import. The free ZIP checks your own files locally in desktop Chrome or Edge.
+- CTP Studios CSV Import Check - [(Link)](https://brayster302.gumroad.com/csv-import-check) - check your own UTF-8 CSV for duplicate IDs, blank IDs, and uneven rows in your browser. No sign-in or file upload. An optional offline ZIP asks for an email at checkout.
 
