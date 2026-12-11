@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+
+- Vox Light CSV Compare - [(Link)](https://k0rgg.github.io/csv-import-demo/compare-csv.html) - Compare two CSV files by one or more key columns in the browser. See which values changed and which records repeat exactly, even when columns move.
