@@ -44,6 +44,7 @@ puts csv_string
 - csvkit - [(Source)](https://github.com/wireservice/csvkit), [(Doc)](http://csvkit.readthedocs.org)
 
 - Panda read_csv - [(Doc)](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html)
+- Variant Shift - [(Source)](https://github.com/vova12345678910/variant-shift-shopify-csv) - Compare Shopify CSV catalog snapshots by product and variant identity.
 
 
 ### Perl
