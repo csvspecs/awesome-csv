@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- CSV Cleaner Toolkit - [(Link)](https://bailey3039.github.io/csv-cleaner-toolkit/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome_csv) - free browser-local CSV cleaner (up to 50 rows): removes blank and duplicate rows, trims whitespace and normalizes email addresses, with no signup or file upload; full toolkit $19 one-time.
