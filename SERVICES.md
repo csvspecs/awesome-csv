@@ -68,6 +68,11 @@ puts csv_string
 - csv - [(Doc)](https://docs.rs/csv)
 
 
+### Desktop
+
+- Textida - [(Link)](https://textida.nks-hub.cz/en/), [(Source)](https://github.com/nks-hub/textida) - free text editor for Windows, macOS and Linux. Switches a CSV or TSV file between source and an editable table; large files are read from disk in pages
+
+
 ### Services / Embed
 
 - WeTransform - [(Doc)](https://www.wetransform.com), [(npm)](https://www.npmjs.com/package/@wetransform/core) - Embeddable AI file importer. Drop-in modal or iframe for B2B SaaS, customers upload CSV (or Excel, PDF, XML, JSON), the AI maps columns to your schema and validates, you receive clean data via API or webhook.
