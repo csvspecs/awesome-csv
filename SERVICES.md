@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- [DoneInTab CSV Viewer & Cleaner]- [(Link)](https://doneintab.com/data-tools/csv-viewer) - Free browser-based CSV viewer with search, duplicate removal, whitespace trimming, blank-row removal and CSV export. Supports comma, semicolon, tab and pipe delimiters. File processing occurs locally in the browser.
