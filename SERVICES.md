@@ -45,6 +45,8 @@ puts csv_string
 
 - Panda read_csv - [(Doc)](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html)
 
+- SheetReview - [(Source)](https://github.com/uniqueopensource/unique-sheetreview), [(Doc)](https://uniqueoss.com/docs/unique-sheetreview) - Checks CSV and Excel files for data-quality issues and exports an annotated workbook for review.
+
 
 ### Perl
 
