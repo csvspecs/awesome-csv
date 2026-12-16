@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- Catalog Workflow Lab - [(Link)](https://catalogworkflowlab.github.io/n8n-csv-audit/#compare) - Free browser-local comparison of two supplier CSVs by SKU. Keeps 0017 and 17 distinct, flags changed or conflicting prices, and exports a review CSV without uploading files.
+
