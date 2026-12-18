@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- Onyxcine Catalog - [(Link)](https://onyxcine.com/catalog) - browser-local Shopify product CSV validator and fixer (inverted compare_at_price, duplicate SKUs, UTF-8/BOM, variant handles). Free up to 10 products, zero login or file upload.
+
