@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- CSV Doctor - [(Link)](https://csv.mybug.dev/), [(Source)](https://github.com/linhchicot/csv-doctor-live) - free browser-local CSV cleanup tools: dedupe (with leading-zero near-duplicate warnings, e.g. `00123` vs `123`), delimiter conversion, CSV to JSON/SQL/YAML, pivot and VLOOKUP-style joins. No signup, no upload - files never leave the browser. Open source (MIT).
