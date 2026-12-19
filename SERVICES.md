@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- ShopDataFix - [(Link)](https://shopdatafix.com/shopify-csv-validator/) - free browser-local Shopify product CSV validator. Checks handles, malformed quotes, shifted columns, and variant fields before import with no signup, store access, or file upload (fixed-CSV export in preview).
