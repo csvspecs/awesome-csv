@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- Park Labs CSV Toolkit - [(Link)](https://parklabs-dev.github.io/csv-toolkit-free/) - free, open-source (MIT) single-file browser tool to preview, split by row count (parts download as one ZIP) and merge CSV files with identical headers. 100% offline: no signup, no upload, files never leave the browser. [(Source)](https://github.com/parklabs-dev/csv-toolkit-free)
+
