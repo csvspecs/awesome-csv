@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+
+- CSV Import Guard by Da Yu / 大鱼 - [(Link)](https://sites.google.com/view/csv-import-guard-dayu) - Free browser-local comparison of source and imported UTF-8 CSVs by a unique key; reports added, missing and changed records without uploading file contents.
