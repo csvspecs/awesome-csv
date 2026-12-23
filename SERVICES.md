@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- PayoutZero - [(Link)](https://effe88.github.io/payoutzero/) - browser-local CSV reconciliation engine that converts raw Etsy, Shopify, Amazon, and Stripe payout CSV statements into cent-balanced QuickBooks Online and Xero journal entries and Excel workbooks. 100% client-side with no signup or file upload; free live preview with optional one-time export unlock.
