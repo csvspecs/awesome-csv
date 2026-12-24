@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+
+- Small tools for messy spreadsheets - [(Link)](https://mr-noor-aldeen.github.io/csv-tools/) - free browser-local set of single-purpose pages for the CSV jobs done by hand every week: an Excel-safe CSV, one date format from mixed values, joining two files, cleaning a list of addresses, reshaping columns. No signup, no upload, nothing leaves the browser, and it works offline.
