@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- Zetrenoid - [(Link)](https://zetrenoid.com/) - free browser-based data tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, deduplicate, merge, split and convert without signup. Files are processed locally in the browser and never uploaded.
