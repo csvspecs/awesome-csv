@@ -45,6 +45,8 @@ puts csv_string
 
 - Panda read_csv - [(Doc)](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html)
 
+- RowVista - [(Source)](https://github.com/kkm6744/rowvista), [(Demo)](https://kkm6744.github.io/rowvista/?lang=en) - Compare CSV snapshots by key and trace a row through a local SQLite history.
+
 
 ### Perl
 
