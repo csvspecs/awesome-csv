@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- CleanTable - [(Link)](https://wuzhu2026.github.io/cleantable/) - browser-local MV3 extension (Edge, MIT) that exports rendered HTML tables and JSON to UTF-8 BOM CSV, TSV, and Markdown (free core), with separate link display-text and URL columns. No signup, no file upload, no telemetry.
