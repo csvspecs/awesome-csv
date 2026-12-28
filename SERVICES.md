@@ -80,3 +80,5 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+
+- Shopify ERP CSV Reconcile - [(Source)](https://github.com/samlina-iit/shopify-erp-reconcile-cli), [(Link)](https://rockengineai.com/tools/reconcile) - free offline reconciliation of Shopify order and inventory CSVs against ERP exports: flags missing or extra orders, amount mismatches, and inventory drift with P1–P4 severity grading and full CSV/Markdown export. Runs 100% locally in the browser (no upload, no signup) or as a zero-dependency MIT Node.js CLI.
