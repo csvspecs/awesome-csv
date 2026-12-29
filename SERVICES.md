@@ -57,6 +57,7 @@ puts csv_string
 - csvtd-parser - [(Source)](https://github.com/OSP-Engineer/csvtd-parser) - zero-dependency, quote-correct parser with conservative delimiter auto-detection (comma stays comma unless another delimiter cleanly wins); runs in Node, the browser and Web Workers
 - d3-dsv - [(Source)](https://github.com/d3/d3-dsv)
 - papaparse - [(Doc)](https://www.papaparse.com/), [(Source)](https://github.com/mholt/PapaParse)
+- shopify-csv-preflight - [(Source)](https://github.com/ww1049282751/shopify-csv-preflight) - zero-dependency Node.js CLI preflight validator for Shopify and WooCommerce supplier CSVs; checks Excel scientific-notation barcodes (`1.23E+11`), GS1 Mod-10 leading zeros, `$0.00`/EU comma-decimal prices, duplicate SKUs, UTF-8 BOM, malformed quotes, and CSV formula injection.
 
 ### Racket
 
