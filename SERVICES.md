@@ -45,6 +45,8 @@ puts csv_string
 
 - Panda read_csv - [(Doc)](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html)
 
+- quorumproof-verify - [(Source)](https://github.com/Quorum-Proof/quorumproof-verify), [(Doc)](https://quorumproof.com/docs/) - Offline MIT Python CLI for .NET banker's rounding versus SQL Server ROUND() batch tie-outs across CSV, TSV, and JSON files, plus stdlib-only SHA-256 manifest verification (optional cryptography extra for Ed25519).
+
 
 ### Perl
 
