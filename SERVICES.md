@@ -80,3 +80,4 @@ puts csv_string
 
 - CSV Preflight - [(Link)](https://softpeanut.github.io/csv-preflight/) - free browser-local CSV validator and normalizer. Checks headers, row widths, duplicate rows, delimiters, and common encoding failures with no signup or file upload.
 
+- VibeKit - [(Link)](https://runvibekit.com/research/csv-import/) - 24 CSV fixtures with expected tables and parser results for JavaScript, Python and Ruby, including quoted newlines and empty fields.
