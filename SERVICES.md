@@ -57,6 +57,7 @@ puts csv_string
 - csvtd-parser - [(Source)](https://github.com/OSP-Engineer/csvtd-parser) - zero-dependency, quote-correct parser with conservative delimiter auto-detection (comma stays comma unless another delimiter cleanly wins); runs in Node, the browser and Web Workers
 - d3-dsv - [(Source)](https://github.com/d3/d3-dsv)
 - papaparse - [(Doc)](https://www.papaparse.com/), [(Source)](https://github.com/mholt/PapaParse)
+- eu-packaging-epr-toolkit - [(Doc)](https://tareledger.crisplo.com/free-eu-packaging-check), [(Source)](https://github.com/ww1049282751/eu-packaging-epr-toolkit) - zero-dependency Node.js/Python CSV forward-fill parser and EU 97/129/EC packaging weight calculator for Shopify order exports (MIT).
 
 ### Racket
 
